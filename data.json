@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T07:22:36.633615+00:00",
+  "checked_at": "2026-12-04T07:56:22.217745+00:00",
   "phrases": [
     "free spins",
     "no deposit",
@@ -46,33 +46,9 @@
     {
       "name": "Bonusy Kasynowe",
       "url": "https://www1.bonusy-kasynowe.com/",
-      "status": "ok",
-      "matches": [
-        {
-          "phrase": "free spins",
-          "excerpt": "z free spinami w Infernos Odbierz bonus Szczegóły Jubileusz nagrodzony 100 free spins z Infernos Odbierz bonus Szczegóły Bonus Vip cash back do 12 000zł w Infernos Odbierz bonus Szczegóły Su"
-        },
-        {
-          "phrase": "darmowe spiny",
-          "excerpt": "Top Bonusy Kasynowe 2026 | Darmowe Spiny | Bez Depozytu Bonusy-Kasynowe .com Najlepsze Bonusy Kasynowe i Promocje - Grudzień 2026 Zebraliśmy pona"
-        },
-        {
-          "phrase": "darmowych spinów",
-          "excerpt": "awin Casino (3) WinLegends (6) Winota (9) YoYo (3) Zen (3) Zet (38) AŻ 300 Darmowych Spinów oraz 8000PLN! Odbierz bonus Szczegóły HIT!!! 50 PLN bez depozytu za samą rejestracje Odbierz bonus Szcze"
-        },
-        {
-          "phrase": "bez depozytu",
-          "excerpt": "Top Bonusy Kasynowe 2026 | Darmowe Spiny | Bez Depozytu Bonusy-Kasynowe .com Najlepsze Bonusy Kasynowe i Promocje - Grudzień 2026 Zebraliśmy ponad 150 aktualnyc"
-        },
-        {
-          "phrase": "bonus za rejestrację",
-          "excerpt": "bonusy (1486) ---------------- Darmowe Spiny (742) Bonus bez depozytu (80) Bonus za rejestrację (233) Bonusy cashback (183) Punkty lojalnościowe (59) Bonusy reload (530) Poker bonusy (4) Kasyno Wszyst"
-        },
-        {
-          "phrase": "bonus bez depozytu",
-          "excerpt": "------------- Wszystkie bonusy (1486) ---------------- Darmowe Spiny (742) Bonus bez depozytu (80) Bonus za rejestrację (233) Bonusy cashback (183) Punkty lojalnościowe (59) Bonusy reload (530) Poke"
-        }
-      ]
+      "status": "error",
+      "matches": [],
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "name": "NoDeposit.games",
@@ -92,9 +68,33 @@
     {
       "name": "Plotkus — darmowe spiny",
       "url": "https://plotkus.pl/darmowe-spiny/",
-      "status": "error",
-      "matches": [],
-      "error": "<urlopen error [Errno -2] Name or service not known>"
+      "status": "ok",
+      "matches": [
+        {
+          "phrase": "free spins",
+          "excerpt": "sem darmowych spinów bez depozytu Kasyna internetowe najczęściej przyznają free spins no deposit na sloty, które gracze dobrze znają i chętnie wyszukują. Oto tytuły, które pojawiają się w pr"
+        },
+        {
+          "phrase": "no deposit",
+          "excerpt": "ch spinów bez depozytu Kasyna internetowe najczęściej przyznają free spins no deposit na sloty, które gracze dobrze znają i chętnie wyszukują. Oto tytuły, które pojawiają się w promocjach na"
+        },
+        {
+          "phrase": "darmowe spiny",
+          "excerpt": "Darmowe Spiny bez depozytu dla Polaków 2026 Darmowe spiny bez depozytu Chcesz pograć na popularnych slotach, nie wpłac"
+        },
+        {
+          "phrase": "darmowych spinów",
+          "excerpt": "i bez depozytu 2026 Kasyna Online Bonus Obrót bonusem Zagraj w kasynie 200 darmowych spinów w Chicken Chase Kod: PL200SPINS x5 i 3 dni Otrzymaj bonus 50 darmowych spinów w Diamond of Jungle x55 Ot"
+        },
+        {
+          "phrase": "bez depozytu",
+          "excerpt": "Darmowe Spiny bez depozytu dla Polaków 2026 Darmowe spiny bez depozytu Chcesz pograć na popularnych slotach, nie wpłacając ani złot"
+        },
+        {
+          "phrase": "bonus bez depozytu",
+          "excerpt": "awdzonych zasad: Zakładaj tylko jedno konto w danym kasynie. Każdy darmowy bonus bez depozytu 2026 przysługuje jednej osobie, a próba obejścia tej zasady kończy się anulowaniem bonusu i często bloka"
+        }
+      ]
     }
   ]
 }
