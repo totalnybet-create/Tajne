@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T07:56:22.217745+00:00",
+  "checked_at": "2026-12-04T20:51:30.031471+00:00",
   "phrases": [
     "free spins",
     "no deposit",
@@ -46,9 +46,33 @@
     {
       "name": "Bonusy Kasynowe",
       "url": "https://www1.bonusy-kasynowe.com/",
-      "status": "error",
-      "matches": [],
-      "error": "HTTP Error 502: Bad Gateway"
+      "status": "ok",
+      "matches": [
+        {
+          "phrase": "free spins",
+          "excerpt": "ress w Fireball Odbierz bonus Szczegóły Bonus Śnieżnego Spinnera do 160% z Free Spins z Ggbet Odbierz bonus Szczegóły Bonus bez depozytu 50 zł w kasynie Brionis Odbierz bonus Szczegóły Czwar"
+        },
+        {
+          "phrase": "darmowe spiny",
+          "excerpt": "Top Bonusy Kasynowe 2026 | Darmowe Spiny | Bez Depozytu Bonusy-Kasynowe .com Najlepsze Bonusy Kasynowe i Promocje - Grudzień 2026 Zebraliśmy pona"
+        },
+        {
+          "phrase": "darmowych spinów",
+          "excerpt": "awin Casino (3) WinLegends (6) Winota (9) YoYo (3) Zen (3) Zet (38) AŻ 300 Darmowych Spinów oraz 8000PLN! Odbierz bonus Szczegóły HIT!!! 50 PLN bez depozytu za samą rejestracje Odbierz bonus Szcze"
+        },
+        {
+          "phrase": "bez depozytu",
+          "excerpt": "Top Bonusy Kasynowe 2026 | Darmowe Spiny | Bez Depozytu Bonusy-Kasynowe .com Najlepsze Bonusy Kasynowe i Promocje - Grudzień 2026 Zebraliśmy ponad 150 aktualnyc"
+        },
+        {
+          "phrase": "bonus za rejestrację",
+          "excerpt": "bonusy (1494) ---------------- Darmowe Spiny (743) Bonus bez depozytu (80) Bonus za rejestrację (233) Bonusy cashback (183) Punkty lojalnościowe (59) Bonusy reload (530) Poker bonusy (4) Kasyno Wszyst"
+        },
+        {
+          "phrase": "bonus bez depozytu",
+          "excerpt": "------------- Wszystkie bonusy (1494) ---------------- Darmowe Spiny (743) Bonus bez depozytu (80) Bonus za rejestrację (233) Bonusy cashback (183) Punkty lojalnościowe (59) Bonusy reload (530) Poke"
+        }
+      ]
     },
     {
       "name": "NoDeposit.games",
